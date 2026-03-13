@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1016738405155",
+    "project_id": "examenmovil--ii",
+    "storage_bucket": "examenmovil--ii.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1016738405155:android:e4a61f1a72f39d5f1e4a96",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1examen2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDE8vRwLnJlnCiFsTbZY0EtVcb71FmNS-8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
